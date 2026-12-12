@@ -14,7 +14,7 @@ func main() {
 	//slice := syntax.GetSomeSlice()
 	//
 	//fmt.Println("printing the slice", slice)
-	//// ------------------------------------------
+	//// ------------------------------------------sd,sf
 	//
 	//fmt.Println("******** maps and sets ********")
 	//mp := syntax.GetRandomMap()
