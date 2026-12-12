@@ -1,7 +1,8 @@
 package main
 
 import (
-	"go-problem-solving-playbook/syntax"
+	"fmt"
+	"go-problem-solving-playbook/objectOriented"
 )
 
 func main() {
@@ -23,7 +24,14 @@ func main() {
 	//fmt.Println()
 
 	// Strings
-	name := "Shubham"
-	name = syntax.PlayingWithStrings(name)
+	//name := "Shubham"
+	//name = syntax.PlayingWithStrings(name)
+
+
+	dog := objectOriented.NewAnimal("sheru", 22)
+	dog.MakeSound()
+	fmt.Println(dog.Age)
+	dog.UpdateAge(22)
+	fmt.Println(dog.Age)
 
 }
