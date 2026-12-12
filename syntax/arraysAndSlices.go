@@ -1,4 +1,4 @@
-package basicSyntax
+package syntax
 
 import "fmt"
 

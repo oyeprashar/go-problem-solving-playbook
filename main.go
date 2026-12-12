@@ -1,17 +1,29 @@
 package main
 
 import (
-	"fmt"
-	"go-problem-solving-playbook/basicSyntax"
+	"go-problem-solving-playbook/syntax"
 )
 
 func main() {
-	fmt.Println("********* Executing the main file *********")
-	arr := basicSyntax.GetSomeArray()
-	fmt.Println("printing the array", arr)
+	//fmt.Println("********* Executing the main file *********")
+	//
+	//fmt.Println("******** arrays and slices ********")
+	//arr := syntax.GetSomeArray()
+	//fmt.Println("printing the array", arr)
+	//
+	//slice := syntax.GetSomeSlice()
+	//
+	//fmt.Println("printing the slice", slice)
+	//// ------------------------------------------
+	//
+	//fmt.Println("******** maps and sets ********")
+	//mp := syntax.GetRandomMap()
+	//
+	//fmt.Println("printing the map", mp)
+	//fmt.Println()
 
-	slice := basicSyntax.GetSomeSlice()
-
-	fmt.Println("printing the slice", slice)
+	// Strings
+	name := "Shubham"
+	name = syntax.PlayingWithStrings(name)
 
 }
