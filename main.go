@@ -1,9 +1,6 @@
 package main
 
-import (
-	"fmt"
-	"go-problem-solving-playbook/syntax"
-)
+import "go-problem-solving-playbook/concurrency"
 
 func main() {
 	//fmt.Println("********* Executing the main file *********")
@@ -33,11 +30,16 @@ func main() {
 	//dog.UpdateAge(22)
 	//fmt.Println(dog.Age)
 
-	results, err := syntax.Divide(112, 0)
+	//results, err := syntax.Divide(112, 0)
+	//
+	//if err != nil {
+	//	fmt.Println(err)
+	//}
+	//fmt.Println(results)
 
-	if err != nil {
-		fmt.Println(err)
-	}
-	fmt.Println(results)
+	//concurrency.PlayingWithGoRoutines()
+	//concurrency.PlayingWithGoRoutinesWithWait()
+	//concurrency.UnbufferedChannelsExample()
+	concurrency.BufferedChannelsExample()
 
 }
