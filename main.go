@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"go-problem-solving-playbook/objectOriented"
+	"go-problem-solving-playbook/syntax"
 )
 
 func main() {
@@ -27,11 +27,17 @@ func main() {
 	//name := "Shubham"
 	//name = syntax.PlayingWithStrings(name)
 
+	//dog := objectOriented.NewAnimal("sheru", 22)
+	//dog.MakeSound()
+	//fmt.Println(dog.Age)
+	//dog.UpdateAge(22)
+	//fmt.Println(dog.Age)
 
-	dog := objectOriented.NewAnimal("sheru", 22)
-	dog.MakeSound()
-	fmt.Println(dog.Age)
-	dog.UpdateAge(22)
-	fmt.Println(dog.Age)
+	results, err := syntax.Divide(112, 0)
+
+	if err != nil {
+		fmt.Println(err)
+	}
+	fmt.Println(results)
 
 }
