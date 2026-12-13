@@ -14,4 +14,5 @@ func TestAdd(t *testing.T) {
 	// TODO : Since we are not adding return, we can add more checks and log blow t.Error and each one of them will
 	// 		be logged while the first will mark it fail as soong as it is reached
 
+	t.Error("A random error message after the first one! Both gets logged")
 }
