@@ -40,6 +40,6 @@ func main() {
 	//concurrency.PlayingWithGoRoutines()
 	//concurrency.PlayingWithGoRoutinesWithWait()
 	//concurrency.UnbufferedChannelsExample()
-	concurrency.BufferedChannelsExample()
+	concurrency.ReadingFromMultipleChannelsExample()
 
 }
