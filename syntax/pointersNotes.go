@@ -16,6 +16,8 @@ package syntax
 
 		- without pointers : A new copy of struct is made and no changes will affect the no original struct instance
 		- with pointers : Address is passed meaning no new copy is made and any changes will change the original struct instance
+		- Accessing member variables : lets say we have pointer to an instance of a struct works perfectly
+			we have a pointer to p but p.Name works just fine
 
 	Pointers for Maps :
 		- We do not need pointers for maps and it is modified and size increases/decreases in place for us
