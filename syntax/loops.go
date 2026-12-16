@@ -14,7 +14,12 @@ func someRandomLoop() {
 	// modern for loop syntax
 	n := 10
 	for range n {
-		fmt.Println(n)
+		fmt.Println("do something where the loop variable is not needed")
+	}
+
+	// another modern loop
+	for i := range n {
+		fmt.Println(i)
 	}
 
 }
