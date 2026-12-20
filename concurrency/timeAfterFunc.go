@@ -8,7 +8,7 @@ import (
 
 func runningAScheduledTask(wg *sync.WaitGroup, seconds int) {
 
-	go time.AfterFunc(time.Duration(seconds)*time.Second, func() {
+	time.AfterFunc(time.Duration(seconds)*time.Second, func() {
 		fmt.Println("executed after ", seconds, " seconds")
 		wg.Done()
 	})
