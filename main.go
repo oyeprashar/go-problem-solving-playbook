@@ -1,6 +1,6 @@
 package main
 
-import "go-problem-solving-playbook/hackerRank"
+import "go-problem-solving-playbook/concurrency"
 
 func main() {
 	//fmt.Println("********* Executing the main file *********")
@@ -41,7 +41,8 @@ func main() {
 	//concurrency.PlayingWithGoRoutinesWithWait()
 	//concurrency.UnbufferedChannelsExample()
 	//concurrency.ReadingFromMultipleChannelsExample()
-	hackerRank.ReadInput()
+	//hackerRank.ReadInput()
 
+	concurrency.PlayingWithTimeAfterFunc()
 
 }
