@@ -14,17 +14,22 @@ func BasicSorting(someIntSlice []int) []int {
 	return someIntSlice
 }
 
-
 // storing a 2D array
 
-func Sort2D(some2DSlice [][]int) [][]int{
+func Sort2D(some2DSlice [][]int) [][]int {
 
 	/*
 		This is equivalent of arr.sort(key = lambda x : x[0])
-	 */
+	*/
 
 	// example  some2DSlice := [][]int{{3, 4}, {1, 5}, {2, 6}}
 
+	// sorting each row of a 2d matrix
+	for i := range len(some2DSlice) {
+		sort.Ints(some2DSlice[i])
+	}
+
+	// sorting each row compared to each others first element (assumes that each row is already sorted)
 	sort.Slice(some2DSlice, func(i, j int) bool {
 
 		// This is saying, for two distinct elements, compare their first value for sorting
@@ -34,8 +39,6 @@ func Sort2D(some2DSlice [][]int) [][]int{
 	return some2DSlice
 
 }
-
-
 
 // custom comparator for objects
 
@@ -54,5 +57,3 @@ func SortPeople(peoples []People) {
 		return peoples[i].Age < peoples[j].Age
 	})
 }
-
-
