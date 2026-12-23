@@ -19,11 +19,15 @@ import (
 				simultaneously and wait for each other if one of them arrive at the line of code early
 
 		* Buffered :
-			- Buffered channels can hold data that's why they are called buffered
-			- Since values can stay in the channels the waiting is different and exchange does have to happen at the same tiem
+			- Buffered channels can hold data that's why they are called buffered (just specify the size in make)
+			- Since values can stay in the channels the waiting is different and exchange does have to happen at the same time
+			- Waiting only happens when channel is full or empty
 			- Send waits only if the buffer is full
 			- Receive waits only if the buffer is empty.
 			- Receiver receives the data in which it was sent
+
+	* Closing any type of channel using close(ch) ends these deadlocks and waiting
+
 */
 
 func UnbufferedChannelsExample() {
@@ -129,7 +133,6 @@ func ReadingFromMultipleChannelsExample() {
 
 		We did not need wait group here since select was waiting for the 3 channels already
 	*/
-
 
 	ch1 := make(chan int)
 	ch2 := make(chan string)

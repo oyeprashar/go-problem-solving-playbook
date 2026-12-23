@@ -13,7 +13,7 @@ func pool() {
 
 	someDataChan := make(chan string)
 
-	for _ = range 4 {
+	for range 4 {
 
 		go func() {
 			for str := range someDataChan {
